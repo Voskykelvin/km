@@ -4,7 +4,7 @@ import Footer from '../components/Footer'
 
 export const metadata: Metadata = {
   title: 'Services — KM Insights MarTech Agency',
-  description: 'Power BI dashboards, marketing automation, executive presentations, market research, and B2B analytics outsourcing. Full MarTech services for SMEs and corporates in Kenya.',
+  description: 'Power BI dashboards, marketing automation, executive presentations, market research, and B2B analytics outsourcing.',
 }
 
 const services = [
